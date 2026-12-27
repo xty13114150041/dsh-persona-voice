@@ -68,7 +68,7 @@ Data lives in `$DSH_HOME/persona-voice/` (default `~/.dsh/persona-voice/`): `set
 - Copy and quote actions still use the original text.
 - The working agent never sees the persona version.
 - The renderer wrapping relies on DSH internals and may break on DSH upgrades; if it does, the original answer is shown.
-- The bundle declares DSH `^0.2.2-rc.2`. An earlier plugin version was tested on DSH Desktop 0.2.2-rc.3 (macOS). For 0.6.0, installation, the settings API, delivery of the browser module, and uninstall were verified in an isolated DSH Web 0.2.2-rc.5 profile. The Desktop UI was not retested.
+- The current source declares DSH `^0.2.2-rc.2 || ^0.3.0-rc.1 || ^0.4.0-rc.1`. For DSH 0.4.0-rc.1, link the current source rather than using the older release package above. An earlier plugin version was tested on DSH Desktop 0.2.2-rc.3 (macOS). The 0.6.0 release package was verified for installation, the settings API, delivery of the browser module, and uninstall in an isolated DSH Web 0.2.2-rc.5 profile.
 
 ## License
 
