@@ -1,9 +1,10 @@
 {
   "name": "@local/dsh-persona-voice",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "private": true,
   "description": "Persona relay for DSH: a second, context-carrying model call rewrites each turn's final answer in your character's voice",
   "license": "MIT",
+  "author": "xty13114150041",
   "repository": {
     "type": "git",
     "url": "https://github.com/xty13114150041/dsh-persona-voice.git"

@@ -22,12 +22,12 @@ The working agent focuses on the task. After each turn, a second, context-carryi
 
 ## Install
 
-**Desktop:** Open **Plugins → Add plugin** and paste the [GitHub Release package](https://github.com/xty13114150041/dsh-persona-voice/releases/download/v0.6.0/dsh-persona-voice.tgz) URL, or download the `.tgz` and select it as a local package.
+**Desktop:** Open **Plugins → Add plugin** and paste the [GitHub Release package](https://github.com/xty13114150041/dsh-persona-voice/releases/download/v0.6.1/dsh-persona-voice.tgz) URL, or download the `.tgz` and select it as a local package.
 
 **Web / CLI:**
 
 ```bash
-dsh plugin --profile web add https://github.com/xty13114150041/dsh-persona-voice/releases/download/v0.6.0/dsh-persona-voice.tgz
+dsh plugin --profile web add https://github.com/xty13114150041/dsh-persona-voice/releases/download/v0.6.1/dsh-persona-voice.tgz
 ```
 
 Replace `web` with your profile name if needed. The package ships runnable JavaScript and needs no build or lifecycle-script approval. Refresh or restart as directed by DSH. Relay is off by default; set a persona and enable it under **Settings → Persona relay**. If the same profile already has a locally linked checkout, remove that link before installing the release. Settings and history are retained.
@@ -68,8 +68,8 @@ Data lives in `$DSH_HOME/persona-voice/` (default `~/.dsh/persona-voice/`): `set
 - Copy and quote actions still use the original text.
 - The working agent never sees the persona version.
 - The renderer wrapping relies on DSH internals and may break on DSH upgrades; if it does, the original answer is shown.
-- The current source declares DSH `^0.2.2-rc.2 || ^0.3.0-rc.1 || ^0.4.0-rc.1`. For DSH 0.4.0-rc.1, link the current source rather than using the older release package above. An earlier plugin version was tested on DSH Desktop 0.2.2-rc.3 (macOS). The 0.6.0 release package was verified for installation, the settings API, delivery of the browser module, and uninstall in an isolated DSH Web 0.2.2-rc.5 profile.
+- Version 0.6.1 declares DSH support for `^0.2.2-rc.2 || ^0.3.0-rc.1 || ^0.4.0-rc.1`. For DSH 0.4.0-rc.1, install 0.6.1 or later.
 
 ## License
 
-MIT
+[MIT](LICENSE) · [xty13114150041](https://github.com/xty13114150041).
